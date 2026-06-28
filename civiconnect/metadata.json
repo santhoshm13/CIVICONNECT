@@ -1,0 +1,6 @@
+{
+  "name": "CiviConnect",
+  "description": "A comprehensive, production-grade Civic Issue Reporting and Resolution Platform where citizens can report local civic problems and tracking departments can resolve them.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
